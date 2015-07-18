@@ -11,4 +11,5 @@
 #五、Web应用设计：[task6](https://github.com/xidian509/webEngineer/tree/master/task6)
 #六、源码实现：[task7](https://github.com/xidian509/webEngineer/tree/master/task7)
 #八、Web应用运维：[task9](https://github.com/xidian509/webEngineer/wiki/Web%E5%BA%94%E7%94%A8%E7%9A%84%E8%BF%90%E8%A1%8C%E4%B8%8E%E7%BB%B4%E6%8A%A4)
+#八、task10：[task10]()
 #十、应用性能和可用性分析：[task11](https://github.com/xidian509/webEngineer/wiki/Web%E5%BA%94%E7%94%A8%E7%9A%84%E6%80%A7%E8%83%BD%E4%B8%8E%E5%8F%AF%E8%A1%8C%E6%80%A7%E5%88%86%E6%9E%90)
